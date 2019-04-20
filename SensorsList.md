@@ -1,7 +1,4 @@
-# Sensors
-
-
-# Sensors
+# Sensors List
 
  ID | Type | Brand | Model | Count | Web |
   ----- | -------- | -------- | -------- | -------- | -------- | 
