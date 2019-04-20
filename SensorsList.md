@@ -1,7 +1,7 @@
 # Sensors
 
  ID | Type | Brand | Model | Count | 
-  ----- | -------- | -------- | -------- | -------- | -------- | -------- | 
+ ----- | -------- | -------- | -------- | -------- | -------- | -------- | 
  | ARG100 | Rain Gauge | Campbell Scientific | ARG100 | 
  | BLS | Large Aperture Scintillometer | Scintec | BLS900 | 
  | CL31 | Ceilometer | Vaisala | CL31 | 7 | 
