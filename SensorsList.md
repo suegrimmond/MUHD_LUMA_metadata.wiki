@@ -1,11 +1,14 @@
 # Sensors
 
- ID | Type | Brand | Model | Count | 
- ----- | -------- | -------- | -------- | -------- | -------- | -------- | 
- | ARG100 | Rain Gauge | Campbell Scientific | ARG100 | 
- | BLS | Large Aperture Scintillometer | Scintec | BLS900 | 
- | CL31 | Ceilometer | Vaisala | CL31 | 7 | 
- | CNR1 | Net Radiometer | Kipp & Zonen | CNR1 | 2 | 
+
+| ID | Type | Brand | Model | Count | 
+| ----- | -------- | -------- | -------- | -------- | -------- | -------- | 
+
+ARG100 | Rain Gauge | Campbell Scientific | ARG100 | 
+BLS | Large Aperture Scintillometer | Scintec | BLS900 | 
+CL31 | Ceilometer | Vaisala | CL31 | 7 | 
+CNR1 | Net Radiometer | Kipp & Zonen | CNR1 | 2 | 
+
  | CNR4 | Net Radiometer | Kipp & Zonen | CNR4 | 4 | 
  | CSAT27 | 1D Sonic Anemometer | Campbell Scientific | CA27 | 2 | 
  | CSAT3 | 3D Sonic Anemometer | Campbell Scientific | CSAT3 | 4 | 
