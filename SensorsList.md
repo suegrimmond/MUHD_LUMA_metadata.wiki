@@ -1,14 +1,14 @@
 # Sensors
 
 
-| ID | Type | Brand | Model | Count | 
-| ----- | -------- | -------- | -------- | -------- | -------- | -------- | 
+# Sensors
 
-ARG100 | Rain Gauge | Campbell Scientific | ARG100 | 
-BLS | Large Aperture Scintillometer | Scintec | BLS900 | 
-CL31 | Ceilometer | Vaisala | CL31 | 7 | 
-CNR1 | Net Radiometer | Kipp & Zonen | CNR1 | 2 | 
-
+ ID | Type | Brand | Model | Count | Web |
+  ----- | -------- | -------- | -------- | -------- | -------- | 
+ | ARG100 | Rain Gauge | Campbell Scientific | ARG100 | 
+ | BLS | Large Aperture Scintillometer | Scintec | BLS900 | 
+ | CL31 | Ceilometer | Vaisala | CL31 | 7 | 
+ | CNR1 | Net Radiometer | Kipp & Zonen | CNR1 | 2 | 
  | CNR4 | Net Radiometer | Kipp & Zonen | CNR4 | 4 | 
  | CSAT27 | 1D Sonic Anemometer | Campbell Scientific | CA27 | 2 | 
  | CSAT3 | 3D Sonic Anemometer | Campbell Scientific | CSAT3 | 4 | 
@@ -63,7 +63,7 @@ CNR1 | Net Radiometer | Kipp & Zonen | CNR1 | 2 |
 
   ## Other Sensors
   From | Sensor  | Comment |
- ----- | -------- | -------- | -------- | -------- | -------- | -------- | 
+ ----- | -------- | -------- | 
  |  Ben Barratt LAQN | Black Carbon  || 
  | Ours  |   Extech  |  Tino walks - MSc UCL |
  | RHUL | Picarro | CO2 CH4 | 
@@ -71,7 +71,7 @@ CNR1 | Net Radiometer | Kipp & Zonen | CNR1 | 2 |
 ## Other data sources/Sensors
 
   Name    | Description   | Comments |
-   ---- | -------- | -------- | -------- | -------- | -------- | -------- | 
+   ---- | -------- | -------- | 
  | AMDAR  | Aircraft data landing/taking off around London | 
  | MSG | Meteosat data | 
  |   ATC | Automated Traffic Counts | 
